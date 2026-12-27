@@ -1,0 +1,30 @@
+{
+  "name": "ogmios-ws-listener-guard",
+  "version": "0.1.0",
+  "description": "Zero-dependency WebSocket JSON-RPC listener-cleanup guard and local loopback conformance harness for Cardano Ogmios and Node.js clients.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "cardano",
+    "ogmios",
+    "websocket",
+    "listener-leak",
+    "json-rpc",
+    "conformance"
+  ],
+  "author": "MeshFrontLab",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
